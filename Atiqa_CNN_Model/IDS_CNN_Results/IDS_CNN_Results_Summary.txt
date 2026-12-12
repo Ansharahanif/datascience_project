@@ -1,0 +1,47 @@
+
+IDS SENTIMENT ANALYSIS - CNN MODEL RESULTS
+
+1. Project Role:
+CNN Model Development and Evaluation
+
+2. Dataset:
+Training Records: 23,273
+Testing Records: 5,819
+Input Feature: clean_text
+Target Label: final_sentiment
+
+3. Model Architecture:
+- Embedding Layer (128 dimensions)
+- Conv1D Layer (128 filters, kernel size 5)
+- GlobalMaxPooling1D
+- Dense Layer (64 neurons)
+- Dropout (0.5)
+- Output Layer (Sigmoid)
+
+4. Training:
+- Optimizer: Adam
+- Loss Function: Binary Crossentropy
+- Batch Size: 64
+- Maximum Epochs: 10
+- Early Stopping: Enabled
+
+5. Final Evaluation:
+Test Accuracy: 87.59%
+Test Loss: 0.294
+
+6. Classification Results:
+Negative:
+Precision: 0.74
+Recall: 0.62
+F1-score: 0.68
+
+Positive:
+Precision: 0.90
+Recall: 0.94
+F1-score: 0.92
+
+7. Conclusion:
+The CNN model achieved 87.59% test accuracy.
+It performed better in identifying positive reviews
+than negative reviews. Further tuning may improve
+negative sentiment detection.
