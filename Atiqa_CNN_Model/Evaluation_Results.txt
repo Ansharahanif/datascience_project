@@ -1,0 +1,43 @@
+# CNN Model Evaluation Results – Atiqa
+
+## 1. Evaluation Overview
+The trained CNN model was evaluated using the separate testing dataset containing 5,819 mobile phone reviews.
+
+## 2. Overall Performance
+
+- Test Accuracy: 87.59%
+- Test Loss: 0.2940
+- Weighted F1-score: 0.87
+
+## 3. Classification Report
+
+| Sentiment | Precision | Recall | F1-score |
+|---|---:|---:|---:|
+| Negative | 0.74 | 0.62 | 0.68 |
+| Positive | 0.90 | 0.94 | 0.92 |
+
+## 4. Confusion Matrix
+
+The confusion matrix was:
+
+[[754, 462],
+ [260, 4343]]
+
+Interpretation:
+
+- 754 Negative reviews were correctly predicted.
+- 462 Negative reviews were predicted as Positive.
+- 260 Positive reviews were predicted as Negative.
+- 4,343 Positive reviews were correctly predicted.
+
+## 5. Visual Evaluation
+The following graphs were generated and saved:
+
+1. Accuracy Graph
+2. Loss Graph
+3. Confusion Matrix Graph
+
+These visualizations help understand model training and testing performance.
+
+## 6. Conclusion
+The CNN model achieved 87.59% test accuracy. It performed better on Positive reviews than Negative reviews. The evaluation results provide an overview of the model's strengths and areas for improvement.
