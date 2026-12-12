@@ -1,0 +1,44 @@
+# CNN Model Training Process – Atiqa
+
+## 1. Dataset
+The model was trained using the prepared mobile phone review dataset.
+
+- Training samples: 23,273
+- Testing samples: 5,819
+- Training labels: Positive and Negative
+- Target column: final_sentiment
+
+## 2. Text Preprocessing
+- Used the clean_text column.
+- Applied Tokenizer to convert text into numerical sequences.
+- Maximum vocabulary size: 20,000.
+- Maximum sequence length: 200.
+- Applied padding to make input sequences equal in length.
+- LabelEncoder converted sentiment labels into numerical values.
+
+## 3. Model Training
+The CNN model was trained with the following settings:
+
+- Optimizer: Adam
+- Loss: Binary Crossentropy
+- Batch Size: 64
+- Maximum Epochs: 10
+- Validation Split: 20%
+
+## 4. EarlyStopping
+EarlyStopping was used to monitor validation loss.
+
+- Monitor: val_loss
+- Patience: 2
+- Restore Best Weights: True
+
+Training stopped after 4 epochs because of the EarlyStopping condition. The best validation weights were restored.
+
+## 5. Model Testing
+After training, the model was evaluated on the separate testing dataset.
+
+- Test Accuracy: 87.59%
+- Test Loss: 0.2940
+
+## 6. Conclusion
+The CNN model was successfully trained and tested on mobile phone reviews. EarlyStopping helped control unnecessary training when validation performance stopped improving.
