@@ -1,0 +1,52 @@
+# CNN Model Architecture – Atiqa
+
+## 1. Project Overview
+This project uses a Convolutional Neural Network (CNN) for binary sentiment classification of mobile phone reviews.
+
+The model classifies reviews into two categories:
+- Positive
+- Negative
+
+## 2. Model Architecture
+
+The CNN model consists of the following layers:
+
+1. **Embedding Layer**
+   - Input vocabulary size: 20,000
+   - Output dimension: 128
+   - Converts text tokens into dense vector representations.
+
+2. **Conv1D Layer**
+   - Filters: 128
+   - Kernel size: 5
+   - Activation: ReLU
+   - Extracts meaningful patterns from text sequences.
+
+3. **GlobalMaxPooling1D**
+   - Selects the strongest extracted features.
+
+4. **Dense Layer**
+   - Units: 64
+   - Activation: ReLU
+
+5. **Dropout Layer**
+   - Rate: 0.5
+   - Helps reduce overfitting.
+
+6. **Output Layer**
+   - Units: 1
+   - Activation: Sigmoid
+   - Produces a probability for binary sentiment classification.
+
+## 3. Compilation Settings
+- Optimizer: Adam
+- Loss Function: Binary Crossentropy
+- Evaluation Metric: Accuracy
+
+## 4. Text Processing Settings
+- Maximum Vocabulary: 20,000 words
+- Maximum Sequence Length: 200
+- Padding: Applied to make sequences equal in length.
+
+## 5. Conclusion
+The CNN architecture learns text patterns from mobile phone reviews and predicts whether their sentiment is Positive or Negative.
