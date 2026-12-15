@@ -1,0 +1,3 @@
+Model,Accuracy,Macro_F1
+Dropout 0.3 CNN,0.868,0.7569168
+DistilBERT Transformer,0.74,0.67

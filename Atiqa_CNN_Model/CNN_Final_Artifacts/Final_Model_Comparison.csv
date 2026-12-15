@@ -1,0 +1,4 @@
+Model,Accuracy (%),Macro F1,Evaluation Details
+CNN (Dropout 0.3),86.8,0.7569,Same 1000 reviews sample
+DistilBERT (Transformer),74.0,0.67,Same 1000 reviews sample
+TF-IDF + Logistic Regression,86.9,,Safi notebook validation result
